@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lebaran Vibes - Slide 🌙✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div id="overlay" class="overlay">
+        <div class="welcome-box">
+            <div class="emoji-hero">🌙✨</div>
+            <h2>Aku ada sesuatu buat buat kamu...</h2>
+            <button onclick="openCard()">next </button>
+        </div>
+    </div>
+
+    <main id="mainCard" class="main-hidden">
+        
+        <div class="slider-container">
+            
+ <div id="slide1" class="card-slide active-slide">
+    <h1 class="main-title">Selamat Idul Fitri Sayang 🌙✨</h1>
+
+    <div class="card-photo-wrapper">
+        <img src="foto-kita.jpg" alt="Foto Kita" class="card-photo">
+    </div>
+                <div class="deco ketupat floating">🌿</div>
+                <div class="deco star floating-slow">⭐</div>
+                <div class="deco moon">🌙</div>
+                <div class="content">
+                    <h3 class="glow-text">Eid Mubarak!</h3>
+                    <h1 class="main-title">Selamat Idul Fitri sayang🌙✨</h1>
+                    <p class="message">
+                        Minal aizin walfaizin bby 🙏, hehe jadi ucapain lagi hehe..,maaf ya kadang aku sering buat kamu marah atau juga bikin mood kamu ikut sebel gegara perlakuan dari aku (mood aku yang kadang begitu..), tapi aku sayang banget sama kamuu..,lov uu bb maaci uda selalu sabar yaah <br><br>
+                        <span class="joke">ini aku ada sedikit sesuatu untuk kamu bby klik yaa yang di bawah iniii </span>
+                    </p>
+                    <button class="next-btn" onclick="nextSlide()">🤗</button>
+                </div>
+            </div>
+
+            <div id="slide2" class="card-slide hidden-slide">
+                <div class="content">
+    <h2 class="main-title">💗</h2>
+    <p class="message">kamu langsung scan ya sayang:</p>
+    
+    <div class="qris-frame">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://link.dana.id/danakaget?c=spf5xp8g2&r=cOBoWa&orderId=20260327101214327315010300166522171346927" alt="QRIS">
+    </div>
+
+    <a href="https://link.dana.id/danakaget?c=spf5xp8g2&r=cOBoWa&orderId=20260327101214327315010300166522171346927" target="_blank" style="text-decoration: none;">
+        <button class="dana-btn">klik aja langsung</button>
+    </a>
+    
+    <button class="back-btn" onclick="prevSlide()">Kembali</button>
+</div>
+            </div>
+            
+        </div>
+        <div class="music-controller">
+            <button id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+        </div>
+
+    </main>
+
+    <audio id="bgMusic" loop>
+        <source src="nadinStar.mp3?v=1" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script> </body>
+</html>
